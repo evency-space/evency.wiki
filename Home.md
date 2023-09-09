@@ -1,1 +1,3 @@
-Welcome to the evency wiki!
+Правила работы с ветками:
+
+1) 
